@@ -44,27 +44,25 @@
   <link rel="icon" type="image/png" href="favicon.png"/>
   <link rel="apple-touch-icon" href="favicon.png"/>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="style.css"/>
 </head>
 <body>
 
 <div class="scroll-progress" id="scrollProgress"></div>
-<div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
 
 <!-- NAV -->
 <nav>
   <div class="nav-logo">Mahfuzur<span>.</span></div>
   <ul class="nav-links">
-    <li><a href="#about">About</a></li>
-    <li><a href="#skills">Skills</a></li>
+    <li><a href="#projects">Results</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#process">Process</a></li>
-    <li><a href="#experience">Experience</a></li>
-    <li><a href="#projects">Projects</a></li>
     <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#about">About</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li><a href="#audit" class="nav-cta">Free Audit</a></li>
   </ul>
   <div class="nav-hamburger" id="navHamburger">
     <span></span><span></span><span></span>
@@ -82,22 +80,52 @@
   <div class="hero-left">
     <p class="hero-greeting">Hello, I'm</p>
     <h1>Mahfuzur <span>Rahman</span></h1>
-    <h2 class="hero-title"><span id="typeRole">B2B Cold Email &amp; Outreach Strategist</span><span class="type-cursor" aria-hidden="true"></span></h2>
+    <h2 class="hero-title"><span id="typeRole">B2B Cold Email &amp; Outreach Strategist</span></h2>
     <p class="hero-desc">I help businesses build structured cold email systems that generate qualified leads, book meetings, and drive real B2B growth.</p>
     <div class="hero-result-badge">
       <i class="fas fa-chart-line"></i> 1,910+ qualified meetings booked across 6+ industries
     </div>
     <div class="hero-buttons">
-      <a href="#projects" class="btn btn-primary">View My Projects</a>
-      <a href="https://wa.me/8801798050915" target="_blank" class="btn btn-outline">Let's Talk</a>
+      <a href="#audit" class="btn btn-primary">Get a Free Outbound Audit</a>
+      <a href="#projects" class="btn btn-outline">See Results</a>
     </div>
   </div>
   <div class="hero-right">
     <div class="hero-photo">
-      <img src="picture.jpg.png" alt="Mahfuzur Rahman" />
+      <img src="mahfuzur-rahman.webp" alt="Mahfuzur Rahman, B2B Cold Email &amp; Outreach Strategist" width="900" height="920" />
     </div>
   </div>
 </section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stats-bar">
+    <div class="stat-item">
+      <div class="stat-number" data-target="2" data-suffix="+">2+</div>
+      <div class="stat-label">Years in Cold Email Outreach</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="93" data-suffix="+">93+</div>
+      <div class="stat-label">Campaign Projects Completed</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="1910" data-suffix="+">1910+</div>
+      <div class="stat-label">Meetings Booked</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="48" data-suffix="+">48+</div>
+      <div class="stat-label">Happy Clients</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number" data-target="2000" data-suffix="+">2000+</div>
+      <div class="stat-label">Sending Inboxes Managed</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-number">5–8%</div>
+      <div class="stat-label">Avg Reply Rate · ~2× industry avg</div>
+    </div>
+  </div>
+</div>
 
 <!-- SERVICES MARQUEE -->
 <div class="services-marquee" aria-label="Services I offer">
@@ -156,81 +184,175 @@
   </div>
 </div>
 
-<!-- ABOUT -->
-<section id="about">
-  <div class="about-highlight-wrap">
-  <div class="about-text-only">
-    <div class="about-top">
-      <div class="section-tag">About Me</div>
-      <h2 class="about-who">Who I Am</h2>
-      <div class="divider" style="margin: 12px 0 28px;"></div>
-    </div>
-    <h3>I'm Mahfuzur Rahman — a B2B Cold Email &amp; Outreach Strategist</h3>
-    <p>Based in Bangladesh, I work at <strong>Accord Tech Solutions</strong>, helping B2B businesses turn cold outreach into <strong>qualified sales meetings and predictable pipeline</strong> — through systems, not one-off campaigns.</p>
-    <p>Here's what most people miss: most cold outreach fails <em>before the first email is even written</em> — the wrong list, weak positioning, no follow-up system, and sending infrastructure that lands in spam. That hidden layer is exactly where I work.</p>
-    <p>I don't just write cold emails — I manage the full system behind them, including <strong>domain and inbox setup, authentication, warm-up, lead sourcing, data cleaning, ICP segmentation, email sequence writing, campaign setup, deliverability monitoring, and performance optimization</strong> using tools like <strong>Instantly.ai</strong>.</p>
-    <p>I've seen perfectly written emails die because they were sent from the wrong domain — and average emails book meetings because everything behind them was built right. So I build in that order: <strong>infrastructure first, targeting second, copy last</strong>. Most people do it backward — which is why their outreach still lands in spam.</p>
-    <p>The result: steady deal flow, more booked meetings, and sustainable B2B growth.</p>
-    <div class="about-tags">
-      <a class="tag tag-link" onclick="openSkill('skill-infrastructure')">Cold Email Infrastructure</a>
-      <a class="tag tag-link" onclick="openSkill('skill-inbox')">Inbox Management & Warm-Up</a>
-      <a class="tag tag-link" onclick="openSkill('skill-lead')">Lead Sourcing & Data Cleaning</a>
-      <a class="tag tag-link" onclick="openSkill('skill-icp')">ICP Segmentation</a>
-      <a class="tag tag-link" onclick="openSkill('skill-copywriting')">Email Copywriting & Sequences</a>
-      <a class="tag tag-link" onclick="openSkill('skill-monitoring')">Campaign Monitoring & Optimization</a>
-    </div>
-  </div>
-  </div>
-</section>
-
-<!-- SKILLS -->
-<section id="skills">
+<!-- PROJECTS -->
+<section id="projects">
   <div class="section-header">
-    <div class="section-tag">Expertise</div>
-    <h2>Skills & Tools</h2>
-    <p>The core expertise behind every cold email system I build — from infrastructure to campaign optimization.</p>
+    <div class="section-tag">01 — Results</div>
+    <h2>Campaigns that <em>book meetings</em></h2>
+    <p>Real B2B projects — the setup, the numbers, the outcome.</p>
     <div class="divider"></div>
+    <div class="proj-progress" aria-hidden="true">
+      <span class="proj-count"><b id="projNow">01</b> / <span id="projTotal">06</span></span>
+      <span class="proj-bar"><i id="projBar"></i></span>
+      <span class="proj-hint">Scroll to explore →</span>
+    </div>
   </div>
-  <div class="skills-grid">
-    <div class="skill-card" id="skill-infrastructure">
-      <div class="skill-icon"><i class="fas fa-server"></i></div>
-      <h4>Cold Email Infrastructure</h4>
-      <p>Setting up domains, inboxes, DNS records, authentication, and the sending foundation needed for safe outbound campaigns.</p>
+  <div class="projects-grid">
+
+    <div class="project-card" onclick="toggleProject(this)">
+      <div class="project-card-header">
+        <div class="project-card-header-text">
+          <div class="project-num">Project 01</div>
+          <h3>Commercial HVAC Lead Generation Campaign</h3>
+          <div class="project-result">Result: 6.4% reply rate, 115+ responses, and 59 sales opportunities (3.29% of leads)</div>
+        </div>
+        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Built a targeted outreach campaign for an HVAC service provider to reach commercial and industrial decision-makers.</p>
+        <ul>
+          <li>Researched the business model and identified the right ICP</li>
+          <li>Collected and verified 1.8K+ valid HVAC leads, then launched 2 campaigns</li>
+          <li>Re-engaged non-responders with a separate nurture sequence</li>
+        </ul>
+        <div class="tool-chips">
+          <span class="chip">Apollo</span>
+          <span class="chip">Debounce</span>
+          <span class="chip">Brevo · Nurture</span>
+          <span class="chip">HVAC Outreach</span>
+        </div>
+      </div>
     </div>
-    <div class="skill-card" id="skill-inbox">
-      <div class="skill-icon"><i class="fas fa-inbox"></i></div>
-      <h4>Inbox Management & Warm-Up</h4>
-      <p>Managing inbox health, warm-up, sending limits, mailbox activity, and sender reputation before and during campaigns.</p>
+
+    <div class="project-card" onclick="toggleProject(this)">
+      <div class="project-card-header">
+        <div class="project-card-header-text">
+          <div class="project-num">Project 02</div>
+          <h3>Cold Email Campaign for IT & Marketing Agency</h3>
+          <div class="project-result">Result: 7.1% reply rate and 2.9% positive reply rate across 13 campaigns</div>
+        </div>
+        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Managed a large-scale cold email campaign to help an agency promote SEO, website design, and reputation management services.</p>
+        <ul>
+          <li>Built targeted B2B lead segments based on the agency's service offers</li>
+          <li>Managed 13 campaigns using 150 inboxes across 50 domains</li>
+        </ul>
+        <div class="tool-chips">
+          <span class="chip">Instantly.ai</span>
+          <span class="chip">HubSpot</span>
+          <span class="chip">Brevo · Nurture</span>
+          <span class="chip">Agency Growth</span>
+        </div>
+      </div>
     </div>
-    <div class="skill-card" id="skill-lead">
-      <div class="skill-icon"><i class="fas fa-database"></i></div>
-      <h4>Lead Sourcing & Data Cleaning</h4>
-      <p>Sourcing, verifying, cleaning, and preparing B2B lead lists so the data is ready for outreach.</p>
+
+    <div class="project-card" onclick="toggleProject(this)">
+      <div class="project-card-header">
+        <div class="project-card-header-text">
+          <div class="project-num">Project 03</div>
+          <h3>Real Estate Cold Email Outreach Campaign</h3>
+          <div class="project-result">Result: 5.6% reply rate, 185+ positive replies, and 90+ meetings booked</div>
+        </div>
+        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Created a targeted outreach system to help a real estate business generate qualified conversations with relevant prospects.</p>
+        <ul>
+          <li>Researched the real estate market and built ICP-based lead segments</li>
+          <li>Collected and verified 7.8K+ leads, then launched 2 campaigns</li>
+        </ul>
+        <div class="tool-chips">
+          <span class="chip">Instantly.ai</span>
+          <span class="chip">Mailchimp · Nurture</span>
+          <span class="chip">Real Estate</span>
+          <span class="chip">Lead Generation</span>
+        </div>
+      </div>
     </div>
-    <div class="skill-card" id="skill-icp">
-      <div class="skill-icon"><i class="fas fa-users-cog"></i></div>
-      <h4>ICP Segmentation</h4>
-      <p>Segmenting prospects by company size, role, industry, and campaign angle to make the outreach more relevant.</p>
+
+    <div class="project-card" onclick="toggleProject(this)">
+      <div class="project-card-header">
+        <div class="project-card-header-text">
+          <div class="project-num">Project 04</div>
+          <h3>Newsletter Outreach for New Business Promotion</h3>
+          <div class="project-result">Result: 7.8% reply rate, 120+ positive replies, and 55+ meetings booked</div>
+        </div>
+        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Built a low-cost outreach campaign to help new and growing businesses increase visibility and reach potential clients.</p>
+        <ul>
+          <li>Researched the target audience and created newsletter-style lead segments</li>
+          <li>Collected and verified 3.9K+ leads, then launched 1 campaign</li>
+        </ul>
+        <div class="tool-chips">
+          <span class="chip">Mailchimp · Nurture</span>
+          <span class="chip">Crunchbase</span>
+          <span class="chip">SMB Growth</span>
+          <span class="chip">Newsletter Outreach</span>
+        </div>
+      </div>
     </div>
-    <div class="skill-card" id="skill-copywriting">
-      <div class="skill-icon"><i class="fas fa-pen-nib"></i></div>
-      <h4>Email Copywriting & Sequences</h4>
-      <p>Writing short, conversational cold emails, follow-ups, and A/B variations designed to create replies.</p>
+
+    <div class="project-card" onclick="toggleProject(this)">
+      <div class="project-card-header">
+        <div class="project-card-header-text">
+          <div class="project-num">Project 05</div>
+          <h3>University Investor Outreach Campaign</h3>
+          <div class="project-result">Result: 5.2% reply rate, 430+ positive replies, and 200+ investor meetings booked</div>
+        </div>
+        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Developed an investor outreach campaign to help a university connect with education-focused investors.</p>
+        <ul>
+          <li>Researched the education investment market and identified relevant investors</li>
+          <li>Collected and verified 23K+ investor leads, then launched 3 campaigns</li>
+        </ul>
+        <div class="tool-chips">
+          <span class="chip">Instantly.ai</span>
+          <span class="chip">Mailchimp · Nurture</span>
+          <span class="chip">Crunchbase</span>
+          <span class="chip">Investor Outreach</span>
+        </div>
+      </div>
     </div>
-    <div class="skill-card" id="skill-monitoring">
-      <div class="skill-icon"><i class="fas fa-chart-line"></i></div>
-      <h4>Campaign Monitoring & Optimization</h4>
-      <p>Tracking opens, replies, bounces, inbox performance, and campaign data to improve outreach quality over time.</p>
+
+    <div class="project-card" onclick="toggleProject(this)">
+      <div class="project-card-header">
+        <div class="project-card-header-text">
+          <div class="project-num">Project 06</div>
+          <h3>Chicago B2B Lead Generation Campaign</h3>
+          <div class="project-result">Result: 6.9% reply rate, 460+ positive replies, and 210+ meetings booked</div>
+        </div>
+        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
+      </div>
+      <div class="project-body">
+        <p class="project-desc">Built a cold email system to help a business connect with Chicago-based SMBs for B2B opportunities.</p>
+        <ul>
+          <li>Researched the target market and built Chicago-focused SMB lead segments</li>
+          <li>Collected and verified 16.5K+ leads, then launched 3 campaigns</li>
+        </ul>
+        <div class="tool-chips">
+          <span class="chip">Instantly.ai</span>
+          <span class="chip">Mailchimp · Nurture</span>
+          <span class="chip">SMB Outreach</span>
+          <span class="chip">Chicago Leads</span>
+        </div>
+      </div>
     </div>
+
   </div>
 </section>
 
 <!-- SERVICES (3D) -->
 <section id="services" class="s3d">
   <div class="section-header">
-    <div class="section-tag">What I Offer</div>
-    <h2>My Services</h2>
-    <p>Scroll through my services — each one comes alive in 3D.</p>
+    <div class="section-tag">02 — Services</div>
+    <h2>Everything behind a system that <em>gets replies</em></h2>
+    <p>Infrastructure, data, copy, deliverability and follow-up — built and run for you.</p>
     <div class="divider"></div>
   </div>
 
@@ -296,7 +418,7 @@
               <div class="cbar c4" style="--h:88%"></div>
               <div class="cbar c5" style="--h:66%"></div>
             </div>
-            <div class="chart-stats"><span><b>79%</b> Open</span><span><b>22%</b> Reply</span><span><b>1.2%</b> Bounce</span></div>
+            <div class="chart-stats"><span><b>6.8%</b> Reply</span><span><b>2.9%</b> Positive</span><span><b>0.9%</b> Bounce</span></div>
           </div>
         </div>
 
@@ -339,7 +461,7 @@
 
     <!-- SCROLLING PANELS -->
     <div class="panels">
-      <div class="panel" data-panel="0">
+      <div class="panel" data-panel="0" id="svc-0">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 01</div>
           <h2>Cold Email System Setup</h2>
@@ -351,13 +473,13 @@
           </ul>
           <div class="chips">
             <span class="chip"><span class="ci" style="background:#6a5cff">in</span>Instantly.ai</span>
-            <span class="chip"><span class="ci" style="background:#9F1239">⌘</span>DNS</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">⌘</span>DNS</span>
             <span class="chip"><span class="ci" style="background:#D97706">🔥</span>Warm-up</span>
           </div>
         </div>
       </div>
 
-      <div class="panel" data-panel="1">
+      <div class="panel" data-panel="1" id="svc-1">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 02</div>
           <h2>ICP &amp; Lead List Building</h2>
@@ -375,7 +497,7 @@
         </div>
       </div>
 
-      <div class="panel" data-panel="2">
+      <div class="panel" data-panel="2" id="svc-2">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 03</div>
           <h2>Email Sequence Writing</h2>
@@ -386,14 +508,14 @@
             <li>Reply-focused, conversational copy</li>
           </ul>
           <div class="chips">
-            <span class="chip"><span class="ci" style="background:#9F1239">✎</span>Copywriting</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">✎</span>Copywriting</span>
             <span class="chip"><span class="ci" style="background:#475569">AB</span>A/B Testing</span>
-            <span class="chip"><span class="ci" style="background:#9F1239">↻</span>Follow-ups</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">↻</span>Follow-ups</span>
           </div>
         </div>
       </div>
 
-      <div class="panel" data-panel="3">
+      <div class="panel" data-panel="3" id="svc-3">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 04</div>
           <h2>Domain, Inbox &amp; Deliverability Management</h2>
@@ -405,13 +527,13 @@
           </ul>
           <div class="chips">
             <span class="chip"><span class="ci" style="background:#10b981">✓</span>Deliverability</span>
-            <span class="chip"><span class="ci" style="background:#9F1239">📊</span>Monitoring</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">📊</span>Monitoring</span>
             <span class="chip"><span class="ci" style="background:#D97706">★</span>Reputation</span>
           </div>
         </div>
       </div>
 
-      <div class="panel" data-panel="4">
+      <div class="panel" data-panel="4" id="svc-4">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 05</div>
           <h2>Campaign Monitoring &amp; Optimization</h2>
@@ -422,14 +544,14 @@
             <li>A/B insights that feed the next round</li>
           </ul>
           <div class="chips">
-            <span class="chip"><span class="ci" style="background:#9F1239">📊</span>Analytics</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">📊</span>Analytics</span>
             <span class="chip"><span class="ci" style="background:#10b981">✓</span>Deliverability</span>
             <span class="chip"><span class="ci" style="background:#475569">AB</span>Optimization</span>
           </div>
         </div>
       </div>
 
-      <div class="panel" data-panel="5">
+      <div class="panel" data-panel="5" id="svc-5">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 06</div>
           <h2>Reporting, Reply Management &amp; Automation</h2>
@@ -441,13 +563,13 @@
           </ul>
           <div class="chips">
             <span class="chip"><span class="ci" style="background:#0f9d58">G</span>Google Sheets</span>
-            <span class="chip"><span class="ci" style="background:#9F1239">↻</span>Automation</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">↻</span>Automation</span>
             <span class="chip"><span class="ci" style="background:#D97706">★</span>Reporting</span>
           </div>
         </div>
       </div>
 
-      <div class="panel" data-panel="6">
+      <div class="panel" data-panel="6" id="svc-6">
         <div class="panel-inner">
           <div class="panel-num">SERVICE 07</div>
           <h2>LinkedIn Outreach &amp; Appointment Setting</h2>
@@ -459,7 +581,7 @@
           </ul>
           <div class="chips">
             <span class="chip"><span class="ci" style="background:#0a66c2">in</span>LinkedIn</span>
-            <span class="chip"><span class="ci" style="background:#9F1239">📅</span>Appointments</span>
+            <span class="chip"><span class="ci" style="background:#1576C0">📅</span>Appointments</span>
             <span class="chip"><span class="ci" style="background:#475569">↻</span>Multichannel</span>
           </div>
         </div>
@@ -471,9 +593,9 @@
 <!-- PROCESS (3D engine) -->
 <section id="process" class="p3d">
   <div class="section-header">
-    <div class="section-tag">My Approach</div>
-    <h2>How I Work</h2>
-    <p>A structured, repeatable engine — scroll to watch each step run live.</p>
+    <div class="section-tag">03 — Process</div>
+    <h2>From ICP to <em>booked meetings</em></h2>
+    <p>Five steps, the same order every time. Infrastructure first, targeting second, copy last.</p>
     <div class="divider"></div>
   </div>
   <div class="p3d-scroll" id="p3dScroll">
@@ -554,9 +676,9 @@
                 <div class="frame"><div class="fcenter">
                   <div class="bars">
                     <div class="booked">📅 Meeting booked!</div>
-                    <div class="barwrap"><div class="bcol c1"></div><div class="blabel"><b>79%</b>Open</div></div>
-                    <div class="barwrap"><div class="bcol c2"></div><div class="blabel"><b>22%</b>Reply</div></div>
-                    <div class="barwrap"><div class="bcol c3"></div><div class="blabel"><b>17%</b>Meetings</div></div>
+                    <div class="barwrap"><div class="bcol c1"></div><div class="blabel"><b>6.8%</b>Reply</div></div>
+                    <div class="barwrap"><div class="bcol c2"></div><div class="blabel"><b>2.9%</b>Positive</div></div>
+                    <div class="barwrap"><div class="bcol c3"></div><div class="blabel"><b>1.3%</b>Meetings</div></div>
                   </div>
                 </div></div>
 
@@ -576,246 +698,11 @@
   </div>
 </section>
 
-<!-- EXPERIENCE -->
-<section id="experience">
-  <div class="section-header">
-    <div class="section-tag">Career</div>
-    <h2>Work Experience</h2>
-    <div class="divider"></div>
-  </div>
-
-  <div class="exp-cards">
-
-    <div class="exp-card">
-      <div class="exp-card-header">
-        <div class="exp-icon"><i class="fas fa-envelope-open-text"></i></div>
-        <div class="exp-card-title-wrap">
-          <h3 class="exp-title">B2B Cold Email &amp; Outreach Strategist</h3>
-          <div class="exp-meta">
-            <span><i class="fas fa-building"></i> Accord Tech Solutions</span>
-            <span><i class="fas fa-calendar-alt"></i> 2025 – Present</span>
-            <span><i class="fas fa-briefcase"></i> Full-time</span>
-          </div>
-        </div>
-      </div>
-      <p class="exp-desc">Managed <strong>93+</strong> B2B cold email campaign projects for <strong>48+</strong> clients, covering lead preparation, sequence writing, campaign setup, monitoring, deliverability checks, and performance optimization using Instantly.ai. For each client, set up and managed <strong>40+</strong> domains and <strong>80+</strong> inboxes to scale outreach safely and protect deliverability.</p>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card-header">
-        <div class="exp-icon"><i class="fas fa-rocket"></i></div>
-        <div class="exp-card-title-wrap">
-          <h3 class="exp-title">Cold Email Campaign Manager</h3>
-          <div class="exp-subtitle">Campaign Strategy & Execution</div>
-        </div>
-      </div>
-      <p class="exp-desc">Built and managed end-to-end campaign workflows, including ICP strategy, lead segmentation, A/B sequence testing, mailbox allocation, campaign launch, follow-up planning, and reply tracking for B2B outreach.</p>
-    </div>
-
-    <div class="exp-card">
-      <div class="exp-card-header">
-        <div class="exp-icon"><i class="fas fa-shield-alt"></i></div>
-        <div class="exp-card-title-wrap">
-          <h3 class="exp-title">Outreach Operations & Deliverability Specialist</h3>
-          <div class="exp-subtitle">Data Quality → Inbox Health → Performance Monitoring</div>
-        </div>
-      </div>
-      <p class="exp-desc">Worked with <strong>165K+</strong> prospect records and managed <strong>500+</strong> sending inboxes, focusing on email verification, duplicate removal, generic email filtering, bounce monitoring, inbox activity, and campaign health checks.</p>
-    </div>
-
-  </div>
-
-  <div class="stats-bar">
-    <div class="stat-item">
-      <div class="stat-number" data-target="2" data-suffix="+">2+</div>
-      <div class="stat-label">Years in Cold Email Outreach</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-number" data-target="93" data-suffix="+">93+</div>
-      <div class="stat-label">Campaign Projects Completed</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-number" data-target="1910" data-suffix="+">1910+</div>
-      <div class="stat-label">Meetings Booked</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-number" data-target="48" data-suffix="+">48+</div>
-      <div class="stat-label">Happy Clients</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-number" data-target="500" data-suffix="+">500+</div>
-      <div class="stat-label">Sending Inboxes Managed</div>
-    </div>
-    <div class="stat-item">
-      <div class="stat-number">9–13%</div>
-      <div class="stat-label">Avg Reply Rate · 3–5× industry</div>
-    </div>
-  </div>
-
-</section>
-
-<!-- PROJECTS -->
-<section id="projects">
-  <div class="section-header">
-    <div class="section-tag">Portfolio</div>
-    <h2>Featured Projects</h2>
-    <p>Real-world B2B cold email projects I've built and executed.</p>
-    <div class="divider"></div>
-  </div>
-  <div class="projects-grid">
-
-    <div class="project-card" onclick="toggleProject(this)">
-      <div class="project-card-header">
-        <div class="project-card-header-text">
-          <div class="project-num">Project 01</div>
-          <h3>Commercial HVAC Lead Generation Campaign</h3>
-        </div>
-        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="project-body">
-        <p class="project-desc">Built a targeted outreach campaign for an HVAC service provider to reach commercial and industrial decision-makers.</p>
-        <ul>
-          <li>Researched the business model and identified the right ICP</li>
-          <li>Collected and verified 1.8K+ valid HVAC leads, then launched 2 campaigns</li>
-        </ul>
-        <div class="project-result">Result: 79% open rate, 627+ responses, and 523+ sales opportunities generated</div>
-        <div class="tool-chips">
-          <span class="chip">Apollo</span>
-          <span class="chip">Debounce</span>
-          <span class="chip">Brevo</span>
-          <span class="chip">HVAC Outreach</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card" onclick="toggleProject(this)">
-      <div class="project-card-header">
-        <div class="project-card-header-text">
-          <div class="project-num">Project 02</div>
-          <h3>Cold Email Campaign for IT & Marketing Agency</h3>
-        </div>
-        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="project-body">
-        <p class="project-desc">Managed a large-scale cold email campaign to help an agency promote SEO, website design, and reputation management services.</p>
-        <ul>
-          <li>Built targeted B2B lead segments based on the agency's service offers</li>
-          <li>Managed 13 campaigns using 150 inboxes across 50 domains</li>
-        </ul>
-        <div class="project-result">Result: 83% open rate, 19% positive response rate, and 17% meeting booked rate</div>
-        <div class="tool-chips">
-          <span class="chip">Instantly.ai</span>
-          <span class="chip">HubSpot</span>
-          <span class="chip">Brevo</span>
-          <span class="chip">Agency Growth</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card" onclick="toggleProject(this)">
-      <div class="project-card-header">
-        <div class="project-card-header-text">
-          <div class="project-num">Project 03</div>
-          <h3>Real Estate Cold Email Outreach Campaign</h3>
-        </div>
-        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="project-body">
-        <p class="project-desc">Created a targeted outreach system to help a real estate business generate qualified conversations with relevant prospects.</p>
-        <ul>
-          <li>Researched the real estate market and built ICP-based lead segments</li>
-          <li>Collected and verified 7.8K+ leads, then launched 2 campaigns</li>
-        </ul>
-        <div class="project-result">Result: 71% open rate, 21% positive response rate, and 16% meeting booked rate</div>
-        <div class="tool-chips">
-          <span class="chip">Instantly.ai</span>
-          <span class="chip">Mailchimp</span>
-          <span class="chip">Real Estate</span>
-          <span class="chip">Lead Generation</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card" onclick="toggleProject(this)">
-      <div class="project-card-header">
-        <div class="project-card-header-text">
-          <div class="project-num">Project 04</div>
-          <h3>Newsletter Outreach for New Business Promotion</h3>
-        </div>
-        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="project-body">
-        <p class="project-desc">Built a low-cost outreach campaign to help new and growing businesses increase visibility and reach potential clients.</p>
-        <ul>
-          <li>Researched the target audience and created newsletter-style lead segments</li>
-          <li>Collected and verified 3.9K+ leads, then launched 1 campaign</li>
-        </ul>
-        <div class="project-result">Result: 86% open rate, 19% positive response rate, and 17% meeting booked rate</div>
-        <div class="tool-chips">
-          <span class="chip">Mailchimp</span>
-          <span class="chip">Crunchbase</span>
-          <span class="chip">SMB Growth</span>
-          <span class="chip">Newsletter Outreach</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card" onclick="toggleProject(this)">
-      <div class="project-card-header">
-        <div class="project-card-header-text">
-          <div class="project-num">Project 05</div>
-          <h3>University Investor Outreach Campaign</h3>
-        </div>
-        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="project-body">
-        <p class="project-desc">Developed an investor outreach campaign to help a university connect with education-focused investors.</p>
-        <ul>
-          <li>Researched the education investment market and identified relevant investors</li>
-          <li>Collected and verified 23K+ investor leads, then launched 3 campaigns</li>
-        </ul>
-        <div class="project-result">Result: 69% open rate, 13% positive response rate, and 9% meeting booked rate</div>
-        <div class="tool-chips">
-          <span class="chip">Instantly.ai</span>
-          <span class="chip">Mailchimp</span>
-          <span class="chip">Crunchbase</span>
-          <span class="chip">Investor Outreach</span>
-        </div>
-      </div>
-    </div>
-
-    <div class="project-card" onclick="toggleProject(this)">
-      <div class="project-card-header">
-        <div class="project-card-header-text">
-          <div class="project-num">Project 06</div>
-          <h3>Chicago B2B Lead Generation Campaign</h3>
-        </div>
-        <span class="project-toggle-icon"><i class="fas fa-plus"></i></span>
-      </div>
-      <div class="project-body">
-        <p class="project-desc">Built a cold email system to help a business connect with Chicago-based SMBs for B2B opportunities.</p>
-        <ul>
-          <li>Researched the target market and built Chicago-focused SMB lead segments</li>
-          <li>Collected and verified 16.5K+ leads, then launched 3 campaigns</li>
-        </ul>
-        <div class="project-result">Result: 77% open rate, 22.09% positive response rate, and 16.7% meeting booked rate</div>
-        <div class="tool-chips">
-          <span class="chip">Instantly.ai</span>
-          <span class="chip">Mailchimp</span>
-          <span class="chip">SMB Outreach</span>
-          <span class="chip">Chicago Leads</span>
-        </div>
-      </div>
-    </div>
-
-  </div>
-</section>
-
 <!-- TESTIMONIALS -->
 <section id="testimonials">
   <div class="section-header">
-    <div class="section-tag">Client Reviews</div>
-    <h2>What Clients Say</h2>
+    <div class="section-tag">04 — Reviews</div>
+    <h2>What clients <em>say</em></h2>
     <p>Feedback from businesses I've helped generate leads and book meetings through cold email.</p>
     <div class="divider"></div>
   </div>
@@ -909,11 +796,113 @@
   </div>
 </section>
 
+<!-- ABOUT -->
+<section id="about">
+  <p class="manifesto">Most cold outreach fails before the first email is even written. I build it in the right order — <span class="hl">infrastructure first, targeting second, copy last.</span></p>
+  <div class="about-highlight-wrap">
+  <div class="about-text-only">
+    <div class="about-top">
+      <div class="section-tag">05 — About</div>
+      <h2 class="about-who">Who I <em>am</em></h2>
+      <div class="divider" style="margin: 12px 0 28px;"></div>
+    </div>
+    <h3>I'm Mahfuzur Rahman — a B2B Cold Email &amp; Outreach Strategist</h3>
+    <p>Based in Bangladesh, I work at <strong>Accord Tech Solutions</strong>, helping B2B businesses turn cold outreach into <strong>qualified sales meetings and predictable pipeline</strong> — through systems, not one-off campaigns.</p>
+    <p>Here's what most people miss: most cold outreach fails <em>before the first email is even written</em> — the wrong list, weak positioning, no follow-up system, and sending infrastructure that lands in spam. That hidden layer is exactly where I work.</p>
+    <p>I don't just write cold emails — I manage the full system behind them, including <strong>domain and inbox setup, authentication, warm-up, lead sourcing, data cleaning, ICP segmentation, email sequence writing, campaign setup, deliverability monitoring, and performance optimization</strong> using tools like <strong>Instantly.ai</strong>.</p>
+    <p>I've seen perfectly written emails die because they were sent from the wrong domain — and average emails book meetings because everything behind them was built right. So I build in that order: <strong>infrastructure first, targeting second, copy last</strong>. Most people do it backward — which is why their outreach still lands in spam.</p>
+    <p>The result: steady deal flow, more booked meetings, and sustainable B2B growth.</p>
+    <div class="about-tags">
+      <a class="tag tag-link" href="#svc-0">Cold Email Infrastructure</a>
+      <a class="tag tag-link" href="#svc-3">Inbox Management & Warm-Up</a>
+      <a class="tag tag-link" href="#svc-1">Lead Sourcing & Data Cleaning</a>
+      <a class="tag tag-link" href="#svc-1">ICP Segmentation</a>
+      <a class="tag tag-link" href="#svc-2">Email Copywriting & Sequences</a>
+      <a class="tag tag-link" href="#svc-4">Campaign Monitoring & Optimization</a>
+    </div>
+  </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience">
+  <div class="section-header">
+    <div class="section-tag">Career</div>
+    <h2>Where I've <em>done the work</em></h2>
+    <div class="divider"></div>
+  </div>
+
+  <div class="exp-cards">
+
+    <div class="exp-card">
+      <div class="exp-card-header">
+        <div class="exp-icon"><i class="fas fa-envelope-open-text"></i></div>
+        <div class="exp-card-title-wrap">
+          <h3 class="exp-title">B2B Cold Email &amp; Outreach Strategist</h3>
+          <div class="exp-meta">
+            <span><i class="fas fa-building"></i> Accord Tech Solutions</span>
+            <span><i class="fas fa-calendar-alt"></i> 2025 – Present</span>
+            <span><i class="fas fa-briefcase"></i> Full-time</span>
+          </div>
+        </div>
+      </div>
+      <p class="exp-desc">Managed <strong>93+</strong> B2B cold email campaign projects for <strong>48+</strong> clients, covering lead preparation, sequence writing, campaign setup, monitoring, deliverability checks, and performance optimization using Instantly.ai. Across all clients, set up and managed <strong>2,000+</strong> sending inboxes to scale outreach safely and protect deliverability.</p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-card-header">
+        <div class="exp-icon"><i class="fas fa-rocket"></i></div>
+        <div class="exp-card-title-wrap">
+          <h3 class="exp-title">Cold Email Campaign Manager</h3>
+          <div class="exp-subtitle">Campaign Strategy & Execution</div>
+        </div>
+      </div>
+      <p class="exp-desc">Built and managed end-to-end campaign workflows, including ICP strategy, lead segmentation, A/B sequence testing, mailbox allocation, campaign launch, follow-up planning, and reply tracking for B2B outreach.</p>
+    </div>
+
+    <div class="exp-card">
+      <div class="exp-card-header">
+        <div class="exp-icon"><i class="fas fa-shield-alt"></i></div>
+        <div class="exp-card-title-wrap">
+          <h3 class="exp-title">Outreach Operations & Deliverability Specialist</h3>
+          <div class="exp-subtitle">Data Quality → Inbox Health → Performance Monitoring</div>
+        </div>
+      </div>
+      <p class="exp-desc">Worked with <strong>165K+</strong> prospect records and managed <strong>2,000+</strong> sending inboxes, focusing on email verification, duplicate removal, generic email filtering, bounce monitoring, inbox activity, and campaign health checks.</p>
+    </div>
+
+  </div>
+
+
+</section>
+
+<!-- FREE AUDIT OFFER -->
+<section id="audit">
+  <div class="audit-card">
+    <div class="audit-copy">
+      <div class="section-tag">Free · No Commitment</div>
+      <h2>Get a free <em>outbound audit</em></h2>
+      <p class="audit-lead">Before you spend another dollar on outreach, find out what's holding your replies back. I'll review your current setup and send you a clear, prioritized fix list — whether you hire me or not.</p>
+      <ul class="audit-list">
+        <li><i class="fas fa-shield-alt"></i><span><strong>Deliverability check</strong> — SPF, DKIM, DMARC, domain &amp; inbox health, spam-risk flags</span></li>
+        <li><i class="fas fa-crosshairs"></i><span><strong>ICP &amp; list review</strong> — are you reaching the right decision-makers?</span></li>
+        <li><i class="fas fa-pen-nib"></i><span><strong>Copy &amp; sequence teardown</strong> — what's killing replies, and what to test next</span></li>
+        <li><i class="fas fa-gift"></i><span><strong>Bonus:</strong> 50 verified sample leads that match your ICP</span></li>
+      </ul>
+      <div class="audit-meta"><span><i class="fas fa-clock"></i> Delivered within 48 hours</span><span><i class="fas fa-lock"></i> Your data stays private</span></div>
+      <div class="audit-buttons">
+        <a href="https://wa.me/8801798050915?text=Hi%20Mahfuzur%2C%20I%27d%20like%20a%20free%20outbound%20audit." target="_blank" rel="noopener" class="btn btn-primary"><i class="fab fa-whatsapp"></i> Claim My Free Audit</a>
+        <a href="#contact" class="btn btn-outline">Or send a message</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
   <div class="section-header">
     <div class="section-tag">Get In Touch</div>
-    <h2>Let's Work Together</h2>
+    <h2>Let's <em>work together</em></h2>
     <p>Ready to build your cold email system? Let's connect.</p>
     <div class="divider"></div>
   </div>
@@ -959,13 +948,15 @@
     </div>
 
     <form class="contact-form" action="https://formsubmit.co/rahmansrbn@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="New message from your portfolio!">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_next" value="https://mahfuzur-rahman-2.github.io/">
+      <input type="hidden" name="_subject" value="New lead from your portfolio!">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://mahfuzur-rahman-2.github.io/#contact">
+      <!-- spam trap: real visitors never see or fill this field; bots that fill it are dropped by FormSubmit -->
+      <input type="text" name="_honey" class="form-honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <input type="text" name="name" placeholder="Your Name" required />
       <input type="email" name="email" placeholder="Your Email" required />
       <input type="text" name="subject" placeholder="Subject" />
-      <textarea name="message" placeholder="Your Message..."></textarea>
+      <textarea name="message" placeholder="Your Message..." required></textarea>
       <button type="submit" class="btn btn-primary">
         <i class="fas fa-paper-plane"></i> Send Message
       </button>
@@ -978,10 +969,13 @@
   <p>© 2025-2026 <span>Mahfuzur Rahman</span>. All rights reserved. &nbsp;|&nbsp; B2B Cold Email &amp; Outreach Strategist</p>
 </footer>
 
-<a href="https://wa.me/8801798050915" target="_blank" rel="noopener" class="float-cta" aria-label="Book a call on WhatsApp">
+<a href="https://wa.me/8801798050915?text=Hi%20Mahfuzur%2C%20I%27d%20like%20to%20book%20a%20call." target="_blank" rel="noopener" class="float-cta" aria-label="Book a call on WhatsApp">
   <i class="fab fa-whatsapp"></i><span>Book a Call</span>
 </a>
 
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3.13.0/dist/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.3.4/dist/lenis.min.js"></script>
 <script>
   // Mobile hamburger menu
   const hamburger = document.getElementById('navHamburger');
@@ -1008,7 +1002,7 @@
       if (window.scrollY >= s.offsetTop - 90) current = s.getAttribute('id');
     });
     navLinks.forEach(a => {
-      a.style.color = a.getAttribute('href') === '#' + current ? '#FB7185' : '';
+      a.style.color = a.getAttribute('href') === '#' + current ? '#4FB0EE' : '';
     });
     // reflect the current section in the URL — without jumping or flooding history
     if (current && current !== lastSection) {
@@ -1048,17 +1042,6 @@
     const isActive = card.classList.contains('active');
     document.querySelectorAll('.project-card').forEach(c => c.classList.remove('active'));
     if (!isActive) card.classList.add('active');
-  }
-
-  function openSkill(id) {
-    document.getElementById('skills').scrollIntoView({ behavior: 'smooth' });
-    setTimeout(() => {
-      document.querySelectorAll('.skill-card').forEach(c => c.classList.remove('highlighted'));
-      const card = document.getElementById(id);
-      card.classList.add('highlighted');
-      card.scrollIntoView({ behavior: 'smooth', block: 'center' });
-      setTimeout(() => card.classList.remove('highlighted'), 5000);
-    }, 600);
   }
 
   // Animated stat counters — count up from 0 when stats-bar scrolls into view
@@ -1186,45 +1169,165 @@
         x: (i * 997) % (W || 1), y: (i * 613) % (H || 1), vx: ((i % 7) - 3) / 18, vy: ((i % 5) - 2) / 18 }));
     }
     resize(); window.addEventListener('resize', resize);
+    if (!('IntersectionObserver' in window)) return;
     function frame() {
       ctx.clearRect(0, 0, W, H);
       for (const p of pts) {
         p.x += p.vx; p.y += p.vy;
         if (p.x < 0 || p.x > W) p.vx *= -1; if (p.y < 0 || p.y > H) p.vy *= -1;
-        ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 7); ctx.fillStyle = 'rgba(251,113,133,0.55)'; ctx.fill();
+        ctx.beginPath(); ctx.arc(p.x, p.y, 1.6, 0, 7); ctx.fillStyle = 'rgba(79,176,238,0.55)'; ctx.fill();
       }
       for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
         const dx = pts[i].x - pts[j].x, dy = pts[i].y - pts[j].y, d = dx * dx + dy * dy;
         if (d < 12000) { ctx.beginPath(); ctx.moveTo(pts[i].x, pts[i].y); ctx.lineTo(pts[j].x, pts[j].y);
-          ctx.strokeStyle = 'rgba(159,18,57,' + (0.2 * (1 - d / 12000)) + ')'; ctx.lineWidth = 1; ctx.stroke(); }
+          ctx.strokeStyle = 'rgba(26,145,218,' + (0.2 * (1 - d / 12000)) + ')'; ctx.lineWidth = 1; ctx.stroke(); }
       }
-      requestAnimationFrame(frame);
+      if (running) requestAnimationFrame(frame);
     }
-    frame();
+    // only animate while the hero is on screen (saves battery once the visitor scrolls on)
+    let running = false;
+    new IntersectionObserver(([e]) => {
+      const was = running; running = e.isIntersecting;
+      if (running && !was) requestAnimationFrame(frame);
+    }).observe(cv);
   })();
 
-  // Hero title — type the role once on load (keeps text if reduced-motion / no JS)
-  (function () {
-    const el = document.getElementById('typeRole');
-    if (!el || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-    const full = el.textContent.trim();
-    el.textContent = ''; let i = 0;
-    (function t() { if (i <= full.length) { el.textContent = full.slice(0, i++); setTimeout(t, 65); } })();
-  })();
-
-  // Scroll progress bar + custom cursor glow
+  // Scroll progress bar
   (function () {
     const prog = document.getElementById('scrollProgress');
-    const glow = document.getElementById('cursorGlow');
     window.addEventListener('scroll', () => {
       const h = document.documentElement.scrollHeight - window.innerHeight;
       if (prog) prog.style.width = (h > 0 ? (window.scrollY / h * 100) : 0) + '%';
     }, { passive: true });
-    if (glow && window.matchMedia('(hover: hover)').matches) {
-      window.addEventListener('mousemove', e => {
-        glow.style.left = e.clientX + 'px'; glow.style.top = e.clientY + 'px'; glow.classList.add('on');
-      }, { passive: true });
+  })();
+
+  // One motion system for the whole page: elements fade up once as they enter, siblings stagger.
+  // Headings underline their accent word after they land. Hero plays the same sequence on load.
+  (function () {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const groups = [
+      ['.hero-left > *', 0.09],
+      ['.stats-strip .stat-item', 0.07],
+      ['.section-header > :not(h2)', 0.06], ['.audit-card', 0], ['.tst-carousel', 0],
+      ['.projects-grid .project-card', 0.08],
+      ['.exp-cards .exp-card', 0.1],
+      ['.contact-wrapper > *', 0.12],
+    ];
+    const els = [];
+    groups.forEach(([sel, step]) => {
+      document.querySelectorAll(sel).forEach((el) => {
+        const i = [...el.parentElement.children].filter(c => c.matches(sel)).indexOf(el); // stagger within its own group
+        el.classList.add('reveal');
+        el.style.setProperty('--d', (step * i).toFixed(2) + 's');
+        els.push(el);
+      });
+    });
+    if (reduce || !('IntersectionObserver' in window)) { els.forEach(el => el.classList.add('is-in')); return; }
+    const io = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15, rootMargin: '0px 0px -6% 0px' });
+    els.forEach(el => io.observe(el));
+  })();
+
+  // ---------------------------------------------------------------------------
+  // Scroll choreography (GSAP + ScrollTrigger + Lenis), modelled on agency-style
+  // transitions: smooth inertia scroll, word-by-word heading reveals, a pinned
+  // horizontal Results track, and a manifesto that lights up as you read it.
+  // Everything degrades to the plain page if the libraries fail to load.
+  // ---------------------------------------------------------------------------
+  (function () {
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!window.gsap || !window.ScrollTrigger) return;
+    gsap.registerPlugin(ScrollTrigger);
+
+    // 1) Smooth inertia scroll on desktop pointers only (touch keeps native scrolling)
+    let lenis = null;
+    if (window.Lenis && !reduce && !matchMedia('(pointer: coarse)').matches) {
+      lenis = new Lenis({ lerp: 0.09, autoRaf: false });
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.add(t => lenis.raf(t * 1000));
+      gsap.ticker.lagSmoothing(0);
+      document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+        const id = a.getAttribute('href'); const el = id.length > 1 && document.querySelector(id);
+        if (!el) return; e.preventDefault(); lenis.scrollTo(el, { offset: -64, duration: 1.4 });
+      }));
     }
+
+    // 2) Headings: split into words, each word slides up out of a mask
+    const splitWords = (root) => {
+      [...root.childNodes].forEach(node => {
+        if (node.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          node.textContent.split(/(\s+)/).forEach(part => {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(' ')); return; }
+            const w = document.createElement('span'); w.className = 'sw';
+            const i = document.createElement('span'); i.className = 'swi'; i.textContent = part;
+            w.appendChild(i); frag.appendChild(w);
+          });
+          node.replaceWith(frag);
+        } else if (node.nodeType === 1) splitWords(node);
+      });
+    };
+    document.querySelectorAll('.section-header h2, .about-who, .audit-card h2').forEach(h => {
+      splitWords(h);
+      if (reduce) { h.classList.add('is-in'); return; }
+      gsap.fromTo(h.querySelectorAll('.swi'), { yPercent: 112 }, {
+        yPercent: 0, duration: 1.25, ease: 'expo.out', stagger: 0.035,
+        scrollTrigger: { trigger: h, start: 'top 86%', once: true, onEnter: () => setTimeout(() => h.classList.add('is-in'), 350) }
+      });
+    });
+
+    // 3) Manifesto: words go from dim to bright as you scroll through it
+    const mf = document.querySelector('.manifesto');
+    if (mf) {
+      const wrapWords = (root) => [...root.childNodes].forEach(node => {
+        if (node.nodeType === 3) {
+          const frag = document.createDocumentFragment();
+          node.textContent.split(/(\s+)/).forEach(p => {
+            if (!p) return;
+            if (/^\s+$/.test(p)) { frag.appendChild(document.createTextNode(' ')); return; }
+            const s = document.createElement('span'); s.className = 'mf-t'; s.textContent = p; frag.appendChild(s);
+          });
+          node.replaceWith(frag);
+        } else if (node.nodeType === 1) wrapWords(node);
+      });
+      wrapWords(mf);
+      if (!reduce) gsap.fromTo(mf.querySelectorAll('.mf-t'), { opacity: 0.12 }, {
+        opacity: 1, ease: 'none', stagger: 0.1,
+        scrollTrigger: { trigger: mf, start: 'top 78%', end: 'bottom 45%', scrub: true }
+      });
+    }
+
+    // 4) Results: pinned horizontal track with progress bar + 01/06 counter (desktop)
+    const mm = gsap.matchMedia();
+    mm.add('(min-width: 900px) and (prefers-reduced-motion: no-preference)', () => {
+      const sec = document.getElementById('projects');
+      const track = sec.querySelector('.projects-grid');
+      const cards = track.querySelectorAll('.project-card');
+      const bar = document.getElementById('projBar'), now = document.getElementById('projNow');
+      document.getElementById('projTotal').textContent = String(cards.length).padStart(2, '0');
+      sec.classList.add('h-scroll');
+      const dist = () => Math.max(0, track.scrollWidth - window.innerWidth);
+      const tween = gsap.to(track, {
+        x: () => -dist(), ease: 'none',
+        scrollTrigger: {
+          trigger: sec, start: 'top top', end: () => '+=' + dist(), pin: true, scrub: 0.8, invalidateOnRefresh: true,
+          onUpdate: s => {
+            bar.style.transform = 'scaleX(' + s.progress + ')';
+            now.textContent = String(Math.min(cards.length, Math.floor(s.progress * cards.length) + 1)).padStart(2, '0');
+          }
+        }
+      });
+      // each card drifts and tilts slightly as it crosses the screen (depth)
+      cards.forEach(c => gsap.fromTo(c, { rotation: 2.5, y: 30 }, {
+        rotation: -1.5, y: -10, ease: 'none',
+        scrollTrigger: { trigger: c, containerAnimation: tween, start: 'left right', end: 'right left', scrub: true }
+      }));
+      return () => sec.classList.remove('h-scroll');
+    });
+
+    window.addEventListener('load', () => ScrollTrigger.refresh());
   })();
 
   // Testimonials auto-slide carousel
