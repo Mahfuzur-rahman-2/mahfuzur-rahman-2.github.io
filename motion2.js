@@ -163,24 +163,9 @@
 
   /* ---------------- REST OF THE PAGE ---------------- */
   (function rest() {
-    if (reduce) return;
-    // career cards rise one after another
-    $$('#experience .exp-card').forEach((c, i) => {
-      gsap.from(c, { y: 70, opacity: 0, rotate: i % 2 ? 1.5 : -1.5, duration: 1.2, ease: 'expo.out', delay: i * .12,
-        scrollTrigger: { trigger: '.exp-cards', start: 'top 82%', once: true } });
-    });
-    gsap.from('#testimonials .tst-carousel', { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out',
-      scrollTrigger: { trigger: '#testimonials .tst-carousel', start: 'top 85%', once: true } });
-    gsap.from('.audit-card', { y: 80, scale: .94, duration: 1.3, ease: 'expo.out',
-      scrollTrigger: { trigger: '#audit', start: 'top 70%', once: true } });
-    // contact: info and form arrive from opposite sides
-    const wide = innerWidth > 800;
-    gsap.from('.contact-info', wide ? { x: -60, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.contact-wrapper', start: 'top 80%', once: true } }
-      : { y: 40, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.contact-info', start: 'top 88%', once: true } });
-    gsap.from('.contact-form', wide ? { x: 60, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: '.contact-wrapper', start: 'top 80%', once: true } }
-      : { y: 40, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.contact-form', start: 'top 90%', once: true } });
-    // magnetic main buttons
-    if (fine) $$('.audit-buttons .btn, .contact-form .btn-primary').forEach(b => {
+    // entrances for these blocks come from the page's own .reveal system; GSAP here only adds magnetic buttons
+    if (reduce || !fine) return;
+    $$('.audit-buttons .btn, .contact-form .btn-primary').forEach(b => {
       const x = gsap.quickTo(b, 'x', { duration: .5, ease: 'power3.out' }), y = gsap.quickTo(b, 'y', { duration: .5, ease: 'power3.out' });
       b.addEventListener('pointermove', e => { const r = b.getBoundingClientRect(); x((e.clientX - r.left - r.width / 2) * .25); y((e.clientY - r.top - r.height / 2) * .35); });
       b.addEventListener('pointerleave', () => { x(0); y(0); });
