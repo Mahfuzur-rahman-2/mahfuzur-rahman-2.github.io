@@ -20,7 +20,7 @@
   <meta name="author" content="Mahfuzur Rahman"/>
   <meta name="keywords" content="B2B cold email, cold email specialist, lead generation, email outreach, appointment setting, Instantly.ai, email deliverability"/>
   <link rel="canonical" href="https://mahfuzur-rahman-2.github.io/"/>
-  <meta name="theme-color" content="#0B0F19"/>
+  <meta name="theme-color" content="#F4EEE8"/>
 
   <!-- Open Graph (WhatsApp, LinkedIn, Facebook) -->
   <meta property="og:type" content="website"/>
@@ -44,9 +44,12 @@
   <link rel="icon" type="image/png" href="favicon.png"/>
   <link rel="apple-touch-icon" href="favicon.png"/>
 
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,700;0,800;1,600;1,700&display=swap" rel="stylesheet"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@300..900&family=Geist+Mono:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet"/>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
   <link rel="stylesheet" href="style.css"/>
+  <link rel="stylesheet" href="v2.css"/>
 </head>
 <body>
 
@@ -56,6 +59,7 @@
 <nav>
   <div class="nav-logo">Mahfuzur<span>.</span></div>
   <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
     <li><a href="#projects">Results</a></li>
     <li><a href="#services">Services</a></li>
     <li><a href="#process">Process</a></li>
@@ -70,7 +74,8 @@
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero" id="home">
+  <div class="hud hud-b" aria-hidden="true"><span>01 &mdash; Intro</span><span id="hudScroll">Scroll 00%</span></div>
   <div class="hero-bg" aria-hidden="true">
     <span class="hero-aura a1"></span><span class="hero-aura a2"></span><span class="hero-aura a3"></span>
     <span class="hero-grid"></span>
@@ -79,7 +84,7 @@
   </div>
   <div class="hero-left">
     <p class="hero-greeting">Hello, I'm</p>
-    <h1>Mahfuzur <span>Rahman</span></h1>
+    <h1>Mahfuzur <span class="hn">Rahman</span></h1>
     <h2 class="hero-title"><span id="typeRole">Outbound Growth Strategist</span></h2>
     <p class="hero-desc">I help businesses build structured cold email systems that generate qualified leads, book meetings, and drive real B2B growth.</p>
     <div class="hero-result-badge">
@@ -94,6 +99,9 @@
     <div class="hero-photo">
       <img src="mahfuzur-rahman.webp" alt="Mahfuzur Rahman, Outbound Growth Strategist" width="900" height="920" />
     </div>
+    <div class="fchip c1" aria-hidden="true"><div class="fi"><b data-count="1200" data-suffix="+">1200+</b><span>Meetings booked</span></div></div>
+    <div class="fchip c2" aria-hidden="true"><div class="fi"><b>5–8%</b><span>Avg reply rate</span></div></div>
+    <div class="fchip c3" aria-hidden="true"><div class="fi"><b data-count="97" data-suffix="+">97+</b><span>Campaigns shipped</span></div></div>
   </div>
 </section>
 
@@ -105,7 +113,7 @@
       <div class="stat-label">Years in Cold Email Outreach</div>
     </div>
     <div class="stat-item">
-      <div class="stat-number" data-target="93" data-suffix="+">93+</div>
+      <div class="stat-number" data-target="97" data-suffix="+">97+</div>
       <div class="stat-label">Campaign Projects Completed</div>
     </div>
     <div class="stat-item">
@@ -846,7 +854,7 @@
           </div>
         </div>
       </div>
-      <p class="exp-desc">Managed <strong>93+</strong> B2B cold email campaign projects for <strong>48+</strong> clients, covering lead preparation, sequence writing, campaign setup, monitoring, deliverability checks, and performance optimization using Instantly.ai. Across all clients, set up and managed <strong>2,000+</strong> sending inboxes to scale outreach safely and protect deliverability.</p>
+      <p class="exp-desc">Managed <strong>97+</strong> B2B cold email campaign projects for <strong>48+</strong> clients, covering lead preparation, sequence writing, campaign setup, monitoring, deliverability checks, and performance optimization using Instantly.ai. Across all clients, set up and managed <strong>2,000+</strong> sending inboxes to scale outreach safely and protect deliverability.</p>
     </div>
 
     <div class="exp-card">
@@ -1356,6 +1364,7 @@
   })();
 
 </script>
+<script src="motion2.js"></script>
 
 </body>
 </html>
