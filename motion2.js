@@ -71,7 +71,7 @@
 
     // leaving the hero: copy lifts away, photo shrinks back, cards peel off at different speeds
     const out = { trigger: hero, start: 'top top', end: 'bottom 25%', scrub: true };
-    gsap.to('.hero-left', { yPercent: -14, opacity: 0, ease: 'none', scrollTrigger: out });
+    gsap.to('.hero-left', innerWidth > 900 ? { yPercent: -14, opacity: 0, ease: 'none', scrollTrigger: out } : { yPercent: 0, ease: 'none', scrollTrigger: out });
     gsap.to('.hero-photo', { yPercent: -7, scale: .93, ease: 'none', scrollTrigger: out });
     gsap.to('.fchip.c1', { y: -150, ease: 'none', scrollTrigger: out });
     gsap.to('.fchip.c2', { y: -90, ease: 'none', scrollTrigger: out });

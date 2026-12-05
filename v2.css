@@ -781,7 +781,7 @@ h2 em,.manifesto .hl,.about-text-only h3,.about-text-only p em,.testimonial-text
   .fchip b{font-size:1.35rem}
   .fchip span{font-size:.52rem;margin-top:4px}
   .fchip.c1{left:0;top:5%}
-  .fchip.c2{right:0;top:40%}
+  .fchip.c2{right:0;top:auto;bottom:19%}
   .fchip.c3{left:3%;bottom:11%}
   .hero h1{font-size:clamp(2.6rem,13vw,3.6rem)!important;white-space:normal!important}
   .hero h1 .hn{display:block}
